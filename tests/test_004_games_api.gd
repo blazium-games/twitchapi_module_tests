@@ -1,8 +1,8 @@
-extends GutTest
+extends AutoworkTest
 
 var secrets = {}
 
-func before_all():
+func _before_all():
 	var f = FileAccess.open("res://secrets.json", FileAccess.READ)
 	if f:
 		var json = JSON.new()
